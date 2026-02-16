@@ -1,0 +1,21 @@
+{
+  "agents": [
+    {
+      "agent_id": "699328dfc1e19e61c2993dd2",
+      "name": "Notification Preferences Agent",
+      "type": "text",
+      "model": "claude-sonnet-4-5",
+      "provider": "anthropic",
+      "temperature": 0.4,
+      "top_p": 0.95,
+      "has_voice": false,
+      "has_image_output": false,
+      "has_file_output": false,
+      "has_knowledge_base": false,
+      "has_schedule": false,
+      "tools": []
+    }
+  ],
+  "workflow_created": true,
+  "total_agents": 1
+}

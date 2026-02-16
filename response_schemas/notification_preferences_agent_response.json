@@ -1,0 +1,44 @@
+{
+  "agent_name": "Notification Preferences Agent",
+  "agent_id": "699328dfc1e19e61c2993dd2",
+  "description": "Conversational agent that understands user's role and work patterns, recommends optimal notification channel routing, priority thresholds, and content category filters. Generates structured preference configurations that populate the rules builder.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "message": "string",
+    "recommendations": [
+      {
+        "category": "string",
+        "channels": {
+          "email": "boolean",
+          "slack": "boolean",
+          "in_app": "boolean"
+        },
+        "priority_threshold": "string",
+        "schedule": "string",
+        "delivery_mode": "string",
+        "reason": "string"
+      }
+    ],
+    "has_recommendations": "boolean"
+  },
+  "example_response": {
+    "message": "The conversational response from the agent",
+    "recommendations": [
+      {
+        "category": "Notification category e.g. HR, IT, Project Updates, Security",
+        "channels": {
+          "email": false,
+          "slack": false,
+          "in_app": false
+        },
+        "priority_threshold": "Minimum priority level: critical, high, medium, low",
+        "schedule": "When to deliver: always, business_hours, custom",
+        "delivery_mode": "How to deliver: instant, digest, batch",
+        "reason": "Why this recommendation suits the user"
+      }
+    ],
+    "has_recommendations": false
+  }
+}

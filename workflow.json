@@ -1,0 +1,22 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Query",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "notification_agent",
+      "type": "Agent",
+      "label": "Notification Preferences Agent",
+      "nodeCategory": "agent"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "notification_agent"
+    }
+  ]
+}

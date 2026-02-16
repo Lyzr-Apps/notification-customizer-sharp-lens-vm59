@@ -1,0 +1,16 @@
+{
+  "agent_name": "Notification Preferences Agent",
+  "agent_id": "699328dfc1e19e61c2993dd2",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "has_voice": false,
+  "has_file_output": false,
+  "has_image_output": false,
+  "has_schedule": false,
+  "schema": {
+    "message": "string - conversational response",
+    "recommendations": "array of objects with category, channels (email/slack/in_app booleans), priority_threshold, schedule, delivery_mode, reason",
+    "has_recommendations": "boolean - whether recommendations are present"
+  }
+}
